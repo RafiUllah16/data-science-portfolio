@@ -12,11 +12,12 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 | 5 | [Fashion-MNIST — MLP vs regularised CNN](05_fashion_cnn.ipynb) | Computer vision · PyTorch | CNN 93.9% vs MLP 90.7% test accuracy (34% fewer errors) |
 | 6 | [Overfitting & Regularisation — Visualised](06_overfitting.ipynb) | ML fundamentals · PyTorch | L2 / early stopping cut the train–test gap from 14.6 to <2.5 points |
 | 7 | [Plant Disease Detection — ResNet-18 + Grad-CAM](07_plant_disease.ipynb) | Transfer learning · explainable AI | 98.8% test accuracy, macro-F1 0.986 on 15 classes (GPU) |
+| 8 | [PINN Inverse Problem — conductivity of a graded material](08_pinn_heat_inverse.ipynb) | Scientific ML · inverse problems | k(x) recovered with 0.66% error from 320 noisy readings; robust to 5% noise |
 | 9 | [Survival Analysis — Kaplan–Meier, Cox & Weibull AFT](09_survival_analysis.ipynb) | Biostatistics | Hormone therapy HR 0.68; held-out C-index ≈ 0.70; PH assumption checked |
 | 10 | [Customer Churn — EDA to profit-optimised retention](10_telco_churn.ipynb) | Business analytics · classification | ROC-AUC 0.84; model-guided targeting ≈ 3× the profit of a blanket campaign |
 
 **Tools:** Python · pandas · NumPy · scikit-learn · statsmodels · lifelines · PyTorch · torchvision · matplotlib · seaborn
 
-**Datasets** (public): [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) · [UCI Heart Disease](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data) · [Medical Cost](https://www.kaggle.com/datasets/mirichoi0218/insurance) · [Fashion-MNIST](https://www.kaggle.com/datasets/zalando-research/fashionmnist) · [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease) · [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · GBSG2 (bundled with lifelines) · AirPassengers (embedded) · synthetic data (projects 0, 6)
+**Datasets** (public): [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) · [UCI Heart Disease](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data) · [Medical Cost](https://www.kaggle.com/datasets/mirichoi0218/insurance) · [Fashion-MNIST](https://www.kaggle.com/datasets/zalando-research/fashionmnist) · [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease) · [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · GBSG2 (bundled with lifelines) · AirPassengers (embedded) · synthetic data (projects 0, 6, 8)
 
 *Author: Rafi Ullah · [Kaggle](https://www.kaggle.com/raffiiullah) · [LinkedIn](https://www.linkedin.com/in/rafi-ullah-3522b226b)*
