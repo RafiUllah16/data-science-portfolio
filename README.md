@@ -1,6 +1,6 @@
 # Data Science & Machine Learning Portfolio
 
-End-to-end projects in data analysis, machine learning, deep learning, scientific ML, cheminformatics, bioinformatics, CFD and biostatistics. Each notebook tells a complete story: question → data → analysis → model → evaluation → conclusions. Every project also runs on Kaggle with full outputs.
+End-to-end projects in data analysis, machine learning, deep learning, scientific ML, cheminformatics, bioinformatics, CFD, biostatistics and live Kaggle competitions. Each notebook tells a complete story: question → data → analysis → model → evaluation → conclusions. Every project also runs on Kaggle with full outputs.
 
 | # | Project | Area | Key result |
 |---|---|---|---|
@@ -19,9 +19,13 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 | 12 | [Cylinder Wake from Scratch — Lattice-Boltzmann CFD → POD → DMD → sparse sensing](12_cylinder_wake_rom.ipynb) | CFD · reduced-order modelling | Own LBM solver (St ≈ 0.21); 6 POD modes hold 98.6% of energy; 8 QR-placed probes rebuild the full field (≈ 13% error) vs >100% for random probes |
 | 13 | [Neural Operator vs CNN — learning a PDE solver for heterogeneous diffusion](13_neural_operator_diffusion.ipynb) | Scientific ML · neural operators | Fourier Neural Operator transfers zero-shot to a finer grid (5.8% vs 38% CNN error); CNN wins in-distribution; honest OOD stress test |
 | 14 | [Can a CNN Learn DNA "Grammar"? — motif spacing, k-mers & interpretability](14_dna_regulatory_grammar.ipynb) | Bioinformatics · deep learning | CNN AUC 0.87 vs 0.67 for k-mers; in-silico mutagenesis puts 80% of key bases on the true motifs (chance 8%) |
+| 15 | [Credit Card Fraud (Kaggle Playground S6E11) — LightGBM + XGBoost + CatBoost rank blend](15_ps_s6e11_credit_card_fraud.ipynb) | Kaggle competition · imbalanced classification | Public leaderboard ROC-AUC **0.947** (OOF 0.9467) on 300k test transactions; GPU boosting, drift check, rank blending |
+| 16 | [House Prices — linear models + gradient boosting blend](16_house_prices.ipynb) | Kaggle competition · regression | Six models on log price, outlier handling, blend weights fitted on out-of-fold predictions |
+| 17 | [Name That LLM — which of 18 frontier models wrote this text?](17_name_that_llm.ipynb) | Kaggle competition · NLP · authorship attribution | Char/word TF-IDF + stylometry, prompt-grouped CV, balanced-accuracy class-bias tuning |
+| 18 | [Enveda CASMI 2026 — molecule ID from mass spectra](18_enveda_casmi_spectral_search.ipynb) | Kaggle competition · metabolomics · cheminformatics | Mass-filtered spectral-library search with fragment + neutral-loss cosine; honest cross-library validation (MRR@25) |
 
-**Tools:** Python · pandas · NumPy · scikit-learn · statsmodels · lifelines · RDKit · PyTorch · SciPy (sparse solvers, QR) · torchvision · matplotlib · seaborn
+**Tools:** Python · pandas · NumPy · scikit-learn · LightGBM · XGBoost · CatBoost · statsmodels · lifelines · RDKit · PyTorch · SciPy (sparse solvers, QR) · torchvision · matplotlib · seaborn
 
-**Datasets** (public): [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) · [UCI Heart Disease](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data) · [Medical Cost](https://www.kaggle.com/datasets/mirichoi0218/insurance) · [Fashion-MNIST](https://www.kaggle.com/datasets/zalando-research/fashionmnist) · [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease) · [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · [ESOL / Delaney](https://github.com/deepchem/deepchem/blob/master/datasets/delaney-processed.csv) · GBSG2 (bundled with lifelines) · AirPassengers (embedded) · synthetic / self-simulated data (projects 0, 6, 8, 12, 13, 14)
+**Datasets** (public): [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) · [UCI Heart Disease](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data) · [Medical Cost](https://www.kaggle.com/datasets/mirichoi0218/insurance) · [Fashion-MNIST](https://www.kaggle.com/datasets/zalando-research/fashionmnist) · [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease) · [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · [ESOL / Delaney](https://github.com/deepchem/deepchem/blob/master/datasets/delaney-processed.csv) · GBSG2 (bundled with lifelines) · AirPassengers (embedded) · Kaggle competition data (projects 15–18) · synthetic / self-simulated data (projects 0, 6, 8, 12, 13, 14)
 
 *Author: Rafi Ullah · [Kaggle](https://www.kaggle.com/raffiiullah) · [LinkedIn](https://www.linkedin.com/in/rafi-ullah-3522b226b)*
