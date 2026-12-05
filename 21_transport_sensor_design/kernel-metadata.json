@@ -1,0 +1,14 @@
+{
+  "id": "raffiiullah/sparse-tracer-transport-inverse-sensor-design",
+  "title": "Sparse tracer images: inverse transport and sensor design",
+  "code_file": "transport_sensor_design.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
