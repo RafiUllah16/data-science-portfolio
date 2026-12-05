@@ -1,0 +1,4 @@
+index,model,validation_accuracy,confidence_cutoff
+0,Logistic regression,0.96657,0.90245
+1,RBF SVM,0.9805,0.89227
+2,Random forest,0.97772,0.5653

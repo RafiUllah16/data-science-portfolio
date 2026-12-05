@@ -29,3 +29,6 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 **Datasets** (public): [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) · [UCI Heart Disease](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data) · [Medical Cost](https://www.kaggle.com/datasets/mirichoi0218/insurance) · [Fashion-MNIST](https://www.kaggle.com/datasets/zalando-research/fashionmnist) · [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease) · [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) · [ESOL / Delaney](https://github.com/deepchem/deepchem/blob/master/datasets/delaney-processed.csv) · GBSG2 (bundled with lifelines) · AirPassengers (embedded) · Kaggle competition data (projects 15–18) · synthetic / self-simulated data (projects 0, 6, 8, 12, 13, 14)
 
 *Author: Rafi Ullah · [Kaggle](https://www.kaggle.com/raffiiullah) · [LinkedIn](https://www.linkedin.com/in/rafi-ullah-3522b226b)*
+
+### Recent applied studies
+- [When digit strokes disappear — corruption and confidence audit](20_digit_corruption_audit/README.md) (5 December 2026): three digit classifiers, four types of controlled damage, fixed confidence-rejection rules and recorded test results. Includes an executable notebook and unit tests.
