@@ -1,0 +1,9 @@
+scenario,method,fixed_minus_method_block_gap,ci_low,ci_high
+stable,rolling,0.00194444,-0.00050926,0.0044919
+stable,rolling_aci,0.00782407,0.00485995,0.01101968
+abrupt_variance,rolling,0.23527778,0.22578588,0.24416782
+abrupt_variance,rolling_aci,0.25796296,0.2480081,0.26777778
+gradual_variance,rolling,0.19763889,0.18759259,0.20791667
+gradual_variance,rolling_aci,0.21893519,0.20735995,0.23027894
+bias_and_variance,rolling,0.23203704,0.22226736,0.24171296
+bias_and_variance,rolling_aci,0.25736111,0.24772685,0.26671296
