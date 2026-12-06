@@ -1,6 +1,6 @@
 # Data Science & Machine Learning Portfolio
 
-End-to-end projects in data analysis, machine learning, deep learning, scientific ML, cheminformatics, bioinformatics, CFD, biostatistics and live Kaggle competitions. Each notebook tells a complete story: question → data → analysis → model → evaluation → conclusions. Every project also runs on Kaggle with full outputs.
+End-to-end projects in data analysis, machine learning, deep learning, scientific ML, cheminformatics, bioinformatics, CFD, biostatistics and live Kaggle competitions. Each notebook tells a complete story: question → data → analysis → model → evaluation → conclusions. Kaggle versions are linked when available; GitHub results and Kaggle publication status are recorded separately.
 
 | # | Project | Area | Key result |
 |---|---|---|---|
@@ -32,3 +32,6 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 
 ### Recent applied studies
 - [When digit strokes disappear — corruption and confidence audit](20_digit_corruption_audit/README.md) (5 December 2026): three digit classifiers, four types of controlled damage, fixed confidence-rejection rules and recorded test results. Includes an executable notebook and unit tests.
+
+- [Sparse image observations for transport-parameter recovery](21_transport_sensor_design/README.md) (5 December 2026): information-based sensor selection compared with random measurements under noise and missing data.
+- [When prediction intervals stop working](22_online_conformal_shift/README.md) (6 December 2026): a prequential comparison of fixed, rolling, and adaptive conformal intervals under distribution shift; 30 paired simulations, six passing tests, and executable notebook output.
