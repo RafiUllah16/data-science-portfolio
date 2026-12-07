@@ -37,3 +37,5 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 - [When prediction intervals stop working](22_online_conformal_shift/README.md) (6 December 2026): a prequential comparison of fixed, rolling, and adaptive conformal intervals under distribution shift; 30 paired simulations, six passing tests, and executable notebook output.
 
 - [Mauna Loa CO₂ forecasting under reporting delays](23_mauna_loa_reporting_delay/README.md) (7 December 2026). Four forecast horizons, three reporting delays and 150 matched forecast origins.
+
+- [Can two wall sensors reveal a hidden heat source?](24_heat_source_localization/README.md) (7 December 2026). Three sensor placements tested on 5,000 simulated heat sources.
