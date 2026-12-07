@@ -35,3 +35,5 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 
 - [Sparse image observations for transport-parameter recovery](21_transport_sensor_design/README.md) (5 December 2026): information-based sensor selection compared with random measurements under noise and missing data.
 - [When prediction intervals stop working](22_online_conformal_shift/README.md) (6 December 2026): a prequential comparison of fixed, rolling, and adaptive conformal intervals under distribution shift; 30 paired simulations, six passing tests, and executable notebook output.
+
+- [Mauna Loa CO₂ forecasting under reporting delays](23_mauna_loa_reporting_delay/README.md) (7 December 2026). Four forecast horizons, three reporting delays and 150 matched forecast origins.
