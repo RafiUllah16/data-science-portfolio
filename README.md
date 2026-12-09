@@ -41,3 +41,5 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 - [Can two wall sensors reveal a hidden heat source?](24_heat_source_localization/README.md) (7 December 2026). Three sensor placements tested on 5,000 simulated heat sources.
 
 - [When a faster wake looks slower on camera](25_wake_sampling/README.md) (8 December 2026). A frame-rate sweep across 400 synthetic wake signals.
+
+- [When the mesh makes dye look diffusive](26_numerical_diffusion/README.md) (9 December 2026). Sixteen transport simulations quantify artificial spreading across grid resolutions and Courant numbers.
