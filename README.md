@@ -43,3 +43,5 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 - [When a faster wake looks slower on camera](25_wake_sampling/README.md) (8 December 2026). A frame-rate sweep across 400 synthetic wake signals.
 
 - [When the mesh makes dye look diffusive](26_numerical_diffusion/README.md) (9 December 2026). Sixteen transport simulations quantify artificial spreading across grid resolutions and Courant numbers.
+
+- [Can swapping two thermometers separate heat loss from sensor lag?](27_swapped_thermometers/README.md) (Project 27). At a 320-second heating period, a probe swap recovered both parameters within 10% in 1,899 of 2,000 long-rod simulations. Repeating the fixed arrangement succeeded in 41. [Kaggle notebook](https://www.kaggle.com/code/raffiiullah/swapped-thermometers)
