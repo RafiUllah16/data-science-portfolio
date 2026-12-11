@@ -45,3 +45,5 @@ End-to-end projects in data analysis, machine learning, deep learning, scientifi
 - [When the mesh makes dye look diffusive](26_numerical_diffusion/README.md) (9 December 2026). Sixteen transport simulations quantify artificial spreading across grid resolutions and Courant numbers.
 
 - [Can swapping two thermometers separate heat loss from sensor lag?](27_swapped_thermometers/README.md) (Project 27). At a 320-second heating period, a probe swap recovered both parameters within 10% in 1,899 of 2,000 long-rod simulations. Repeating the fixed arrangement succeeded in 41. [Kaggle notebook](https://www.kaggle.com/code/raffiiullah/swapped-thermometers)
+
+- [How far ahead should a Connect X player look?](28_connectx_search/README.md) (Project 28). In 80 paired-opening simulations, five-move search won 35 of 40 games against one-move search and 23 of 40 against three-move search.
